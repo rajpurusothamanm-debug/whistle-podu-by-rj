@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSK Analysis by: RJ</title>
+  <meta name="description" content="CSK Analysis by RJ – Explore CSK squad, player stats, match history, batting records, bowling records, and IPL legacy from 2008 to now." />
+  <meta property="og:title" content="CSK Analysis by: RJ" />
+  <meta property="og:description" content="All CSK players, batting & bowling stats, match history since 2008. Analysed by RJ." />
+  <meta property="og:image" content="images/hero.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-icon">🦁</div>
+        <div class="logo-text">
+          <span class="logo-csk">CSK</span>
+          <span class="logo-full">Chennai Super Kings</span>
+        </div>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" onclick="showPage('home')">Home</a>
+        <a href="#squad" class="nav-link" onclick="showPage('squad')">Squad</a>
+        <a href="#stats" class="nav-link" onclick="showPage('stats')">Statistics</a>
+        <a href="#matches" class="nav-link" onclick="showPage('matches')">Match History</a>
+        <a href="#records" class="nav-link" onclick="showPage('records')">Records</a>
+        <a href="#gallery" class="nav-link" onclick="showPage('gallery')">Gallery</a>
+      </div>
+      <button class="nav-cta" onclick="showPage('squad')">View Squad</button>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HOME PAGE -->
+  <div id="page-home" class="page active">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="images/hero.png" alt="CSK Stadium" class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge animate-fade-up">🏆 5× IPL Champions</div>
+        <h1 class="hero-title animate-fade-up delay-1">
+          <span class="yellow">Whistle</span> Podu,<br/>
+          <span class="white">We Are</span> <span class="yellow-gradient">Super Kings</span>
+        </h1>
+        <p class="hero-sub animate-fade-up delay-2">The most successful franchise in IPL history. One team. One spirit. Unmatched legacy since 2008.</p>
+        <div class="hero-buttons animate-fade-up delay-3">
+          <button class="btn-primary" onclick="showPage('squad')">Meet the Squad</button>
+          <button class="btn-outline" onclick="showPage('stats')">View Stats</button>
+        </div>
+        <div class="hero-stats animate-fade-up delay-4">
+          <div class="hstat"><span class="hstat-num">5</span><span class="hstat-label">IPL Titles</span></div>
+          <div class="hstat-div"></div>
+          <div class="hstat"><span class="hstat-num">254</span><span class="hstat-label">Matches Played</span></div>
+          <div class="hstat-div"></div>
+          <div class="hstat"><span class="hstat-num">160+</span><span class="hstat-label">Wins</span></div>
+          <div class="hstat-div"></div>
+          <div class="hstat"><span class="hstat-num">2008</span><span class="hstat-label">Founded</span></div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+      </div>
+    </section>
+
+    <!-- LEGACY BANNER -->
+    <section class="legacy-banner">
+      <div class="ticker-wrap">
+        <div class="ticker">
+          <span>🏆 IPL Champions 2010</span>
+          <span>•</span>
+          <span>🏆 IPL Champions 2011</span>
+          <span>•</span>
+          <span>🏆 IPL Champions 2018</span>
+          <span>•</span>
+          <span>🏆 IPL Champions 2021</span>
+          <span>•</span>
+          <span>🏆 IPL Champions 2023</span>
+          <span>•</span>
+          <span>⭐ MS Dhoni – World's Greatest Captain</span>
+          <span>•</span>
+          <span>🔥 Whistle Podu!</span>
+          <span>•</span>
+          <span>🦁 Yellove Forever</span>
+          <span>•</span>
+          <span>🏆 IPL Champions 2010</span>
+          <span>•</span>
+          <span>🏆 IPL Champions 2011</span>
+          <span>•</span>
+          <span>🏆 IPL Champions 2018</span>
+          <span>•</span>
+          <span>🏆 IPL Champions 2021</span>
+          <span>•</span>
+          <span>🏆 IPL Champions 2023</span>
+          <span>•</span>
+          <span>⭐ MS Dhoni – World's Greatest Captain</span>
+          <span>•</span>
+          <span>🔥 Whistle Podu!</span>
+          <span>•</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TROPHIES SECTION -->
+    <section class="trophies-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-pill">Our Legacy</div>
+          <h2 class="section-title">5 Times <span class="yellow">Champions</span></h2>
+          <p class="section-sub">No team in IPL history has lifted the trophy as many times as the Chennai Super Kings.</p>
+        </div>
+        <div class="trophies-grid">
+          <div class="trophy-card"><div class="trophy-year">2010</div><div class="trophy-icon">🏆</div><div class="trophy-label">Champions</div><div class="trophy-detail">Beat Mumbai Indians<br/>by 22 runs</div></div>
+          <div class="trophy-card"><div class="trophy-year">2011</div><div class="trophy-icon">🏆</div><div class="trophy-label">Champions</div><div class="trophy-detail">Beat RCB<br/>by 58 runs</div></div>
+          <div class="trophy-card featured-trophy"><div class="trophy-year">2018</div><div class="trophy-icon">🏆</div><div class="trophy-label">Champions</div><div class="trophy-detail">Beat SRH<br/>by 8 wickets</div></div>
+          <div class="trophy-card"><div class="trophy-year">2021</div><div class="trophy-icon">🏆</div><div class="trophy-label">Champions</div><div class="trophy-detail">Beat KKR<br/>by 27 runs</div></div>
+          <div class="trophy-card"><div class="trophy-year">2023</div><div class="trophy-icon">🏆</div><div class="trophy-label">Champions</div><div class="trophy-detail">Beat GT<br/>by 5 wickets</div></div>
+        </div>
+        <div class="trophies-img-wrap">
+          <img src="images/trophies.png" alt="CSK Trophies" class="trophies-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PLAYERS -->
+    <section class="featured-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-pill">Squad Spotlight</div>
+          <h2 class="section-title">Meet Our <span class="yellow">Heroes</span></h2>
+        </div>
+        <div class="featured-grid">
+          <div class="featured-card" onclick="openPlayerModal('dhoni')">
+            <div class="featured-img-wrap">
+              <img src="images/dhoni.png" alt="MS Dhoni" />
+              <div class="featured-overlay"><span>View Profile</span></div>
+            </div>
+            <div class="featured-info">
+              <div class="featured-role">Wicketkeeper-Batter</div>
+              <h3>MS Dhoni</h3>
+              <div class="featured-meta"><span>🏏 5,082 IPL Runs</span><span>Captain</span></div>
+            </div>
+          </div>
+          <div class="featured-card" onclick="openPlayerModal('jadeja')">
+            <div class="featured-img-wrap">
+              <img src="images/jadeja.png" alt="Ravindra Jadeja" />
+              <div class="featured-overlay"><span>View Profile</span></div>
+            </div>
+            <div class="featured-info">
+              <div class="featured-role">All-Rounder</div>
+              <h3>Ravindra Jadeja</h3>
+              <div class="featured-meta"><span>🏏 2,692 IPL Runs</span><span>⚡ 127 Wickets</span></div>
+            </div>
+          </div>
+          <div class="featured-card" onclick="openPlayerModal('ruturaj')">
+            <div class="featured-img-wrap">
+              <img src="images/ruturaj.png" alt="Ruturaj Gaikwad" />
+              <div class="featured-overlay"><span>View Profile</span></div>
+            </div>
+            <div class="featured-info">
+              <div class="featured-role">Top-Order Batter</div>
+              <h3>Ruturaj Gaikwad</h3>
+              <div class="featured-meta"><span>🏏 3,418 IPL Runs</span><span>Captain 2024</span></div>
+            </div>
+          </div>
+          <div class="featured-card" onclick="openPlayerModal('bravo')">
+            <div class="featured-img-wrap">
+              <img src="images/bravo.png" alt="Dwayne Bravo" />
+              <div class="featured-overlay"><span>View Profile</span></div>
+            </div>
+            <div class="featured-info">
+              <div class="featured-role">All-Rounder</div>
+              <h3>Dwayne Bravo</h3>
+              <div class="featured-meta"><span>⚡ 183 Wickets</span><span>Purple Cap</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="view-all-wrap">
+          <button class="btn-primary" onclick="showPage('squad')">View Full Squad →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK STATS -->
+    <section class="quick-stats-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-pill">By the Numbers</div>
+          <h2 class="section-title">CSK <span class="yellow">at a Glance</span></h2>
+        </div>
+        <div class="stats-cards">
+          <div class="stat-card"><div class="stat-icon">🏏</div><div class="stat-val counter" data-target="5082">0</div><div class="stat-name">Dhoni's IPL Runs</div></div>
+          <div class="stat-card"><div class="stat-icon">⚡</div><div class="stat-val counter" data-target="183">0</div><div class="stat-name">Bravo's IPL Wickets</div></div>
+          <div class="stat-card"><div class="stat-icon">🌟</div><div class="stat-val counter" data-target="254">0</div><div class="stat-name">Matches Played</div></div>
+          <div class="stat-card"><div class="stat-icon">🏆</div><div class="stat-val counter" data-target="5">0</div><div class="stat-name">IPL Titles</div></div>
+          <div class="stat-card"><div class="stat-icon">📈</div><div class="stat-val">63%</div><div class="stat-name">Win Rate</div></div>
+          <div class="stat-card"><div class="stat-icon">🎯</div><div class="stat-val counter" data-target="12">0</div><div class="stat-name">Finals Reached</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER on Home -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-logo">🦁 CSK</div>
+            <p>Chennai Super Kings – The most successful franchise in IPL history. Whistle Podu!</p>
+            <div class="footer-socials">
+              <a href="#" class="social-btn">𝕏</a>
+              <a href="#" class="social-btn">📘</a>
+              <a href="#" class="social-btn">📸</a>
+              <a href="#" class="social-btn">▶️</a>
+            </div>
+          </div>
+          <div class="footer-links-col">
+            <h4>Explore</h4>
+            <a href="#" onclick="showPage('home')">Home</a>
+            <a href="#" onclick="showPage('squad')">Squad</a>
+            <a href="#" onclick="showPage('stats')">Statistics</a>
+            <a href="#" onclick="showPage('matches')">Match History</a>
+          </div>
+          <div class="footer-links-col">
+            <h4>Team</h4>
+            <a href="#">About CSK</a>
+            <a href="#">Coaching Staff</a>
+            <a href="#">Management</a>
+            <a href="#">Partnerships</a>
+          </div>
+          <div class="footer-links-col">
+            <h4>Fan Zone</h4>
+            <a href="#">Merchandise</a>
+            <a href="#">Tickets</a>
+            <a href="#">Fan Club</a>
+            <a href="#">CSK Academy</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2024 CSK Analysis by: RJ | Raj. All rights reserved. | Fan Portal</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- SQUAD PAGE -->
+  <div id="page-squad" class="page">
+    <div class="page-hero">
+      <div class="container">
+        <h1 class="page-title">CSK <span class="yellow">Squad 2024</span></h1>
+        <p class="page-sub">Our warriors. Our pride. The men in yellow who make history.</p>
+      </div>
+    </div>
+    <div class="container">
+      <!-- Filter Tabs -->
+      <div class="filter-tabs" id="squadFilter">
+        <button class="filter-btn active" onclick="filterSquad('all', this)">All Players</button>
+        <button class="filter-btn" onclick="filterSquad('batter', this)">Batters</button>
+        <button class="filter-btn" onclick="filterSquad('bowler', this)">Bowlers</button>
+        <button class="filter-btn" onclick="filterSquad('allrounder', this)">All-Rounders</button>
+        <button class="filter-btn" onclick="filterSquad('wk', this)">Wicket-Keepers</button>
+      </div>
+      <div class="squad-grid" id="squadGrid"></div>
+    </div>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-bottom"><p>© 2024 CSK Analysis by: RJ | Raj. All rights reserved.</p></div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- STATS PAGE -->
+  <div id="page-stats" class="page">
+    <div class="page-hero">
+      <div class="container">
+        <h1 class="page-title">Player <span class="yellow">Statistics</span></h1>
+        <p class="page-sub">Complete batting and bowling records for every CSK player in IPL history.</p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="stats-tabs">
+        <button class="stats-tab active" id="battingTabBtn" onclick="switchStatsTab('batting')">🏏 Batting Stats</button>
+        <button class="stats-tab" id="bowlingTabBtn" onclick="switchStatsTab('bowling')">⚡ Bowling Stats</button>
+      </div>
+
+      <!-- Batting Stats Table -->
+      <div id="battingStats" class="stats-panel active">
+        <div class="table-controls">
+          <input type="text" id="battingSearch" placeholder="Search player..." class="search-input" oninput="filterTable('batting')" />
+          <select class="sort-select" id="battingSort" onchange="sortTable('batting')">
+            <option value="runs">Sort by Runs</option>
+            <option value="avg">Sort by Average</option>
+            <option value="sr">Sort by Strike Rate</option>
+            <option value="matches">Sort by Matches</option>
+            <option value="hundreds">Sort by 100s</option>
+            <option value="fifties">Sort by 50s</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table class="stats-table" id="battingTable">
+            <thead>
+              <tr>
+                <th>#</th><th>Player</th><th>Matches</th><th>Innings</th><th>Runs</th>
+                <th>HS</th><th>Avg</th><th>SR</th><th>100s</th><th>50s</th><th>4s</th><th>6s</th>
+              </tr>
+            </thead>
+            <tbody id="battingTbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Bowling Stats Table -->
+      <div id="bowlingStats" class="stats-panel">
+        <div class="table-controls">
+          <input type="text" id="bowlingSearch" placeholder="Search player..." class="search-input" oninput="filterTable('bowling')" />
+          <select class="sort-select" id="bowlingSort" onchange="sortTable('bowling')">
+            <option value="wickets">Sort by Wickets</option>
+            <option value="economy">Sort by Economy</option>
+            <option value="avg">Sort by Average</option>
+            <option value="matches">Sort by Matches</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table class="stats-table" id="bowlingTable">
+            <thead>
+              <tr>
+                <th>#</th><th>Player</th><th>Matches</th><th>Overs</th><th>Wickets</th>
+                <th>Best</th><th>Avg</th><th>Economy</th><th>SR</th><th>4W</th><th>5W</th>
+              </tr>
+            </thead>
+            <tbody id="bowlingTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-bottom"><p>© 2024 CSK Analysis by: RJ | Raj. All rights reserved.</p></div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MATCHES PAGE -->
+  <div id="page-matches" class="page">
+    <div class="page-hero">
+      <div class="container">
+        <h1 class="page-title">Match <span class="yellow">History</span></h1>
+        <p class="page-sub">Every IPL match played by CSK from 2008 to present — results, scorecards, and highlights.</p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="matches-filter">
+        <select class="sort-select" id="yearFilter" onchange="filterMatches()">
+          <option value="all">All Seasons</option>
+          <option value="2008">2008</option><option value="2009">2009</option>
+          <option value="2010">2010</option><option value="2011">2011</option>
+          <option value="2012">2012</option><option value="2013">2013</option>
+          <option value="2014">2014</option><option value="2015">2015</option>
+          <option value="2018">2018</option><option value="2019">2019</option>
+          <option value="2020">2020</option><option value="2021">2021</option>
+          <option value="2022">2022</option><option value="2023">2023</option>
+          <option value="2024">2024</option>
+        </select>
+        <select class="sort-select" id="resultFilter" onchange="filterMatches()">
+          <option value="all">All Results</option>
+          <option value="W">Wins</option>
+          <option value="L">Losses</option>
+        </select>
+        <input type="text" id="matchSearch" placeholder="Search opponent..." class="search-input" oninput="filterMatches()" />
+      </div>
+      <div class="match-count" id="matchCount"></div>
+      <div class="matches-list" id="matchesList"></div>
+    </div>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-bottom"><p>© 2024 CSK Analysis by: RJ | Raj. All rights reserved.</p></div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- RECORDS PAGE -->
+  <div id="page-records" class="page">
+    <div class="page-hero">
+      <div class="container">
+        <h1 class="page-title">CSK <span class="yellow">Records</span></h1>
+        <p class="page-sub">Milestones, records, and legendary performances that define CSK's legacy.</p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="records-grid" id="recordsGrid"></div>
+    </div>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-bottom"><p>© 2024 CSK Analysis by: RJ | Raj. All rights reserved.</p></div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- GALLERY PAGE -->
+  <div id="page-gallery" class="page">
+    <div class="page-hero">
+      <div class="container">
+        <h1 class="page-title">CSK <span class="yellow">Gallery</span></h1>
+        <p class="page-sub">Iconic moments, victories, and memories that live forever in yellow.</p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="gallery-grid">
+        <div class="gallery-item large"><img src="images/hero.png" alt="CSK Stadium" /><div class="gallery-caption">MA Chidambaram – CSK's Home Fort</div></div>
+        <div class="gallery-item"><img src="images/dhoni.png" alt="MS Dhoni" /><div class="gallery-caption">MS Dhoni – The Legend</div></div>
+        <div class="gallery-item"><img src="images/jadeja.png" alt="Ravindra Jadeja" /><div class="gallery-caption">Jadeja – The All-Rounder</div></div>
+        <div class="gallery-item"><img src="images/ruturaj.png" alt="Ruturaj Gaikwad" /><div class="gallery-caption">Ruturaj – Future Captain</div></div>
+        <div class="gallery-item large"><img src="images/trophies.png" alt="CSK Trophies" /><div class="gallery-caption">5 Titles – Unmatched Legacy</div></div>
+        <div class="gallery-item"><img src="images/bravo.png" alt="Dwayne Bravo" /><div class="gallery-caption">DJ Bravo – Purple Cap Legend</div></div>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-bottom"><p>© 2024 CSK Analysis by: RJ | Raj. All rights reserved.</p></div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- PLAYER MODAL -->
+  <div class="modal-overlay" id="playerModal" onclick="closeModal(event)">
+    <div class="modal-box" id="modalBox">
+      <button class="modal-close" onclick="closePlayerModal()">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
